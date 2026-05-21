@@ -1,0 +1,20 @@
+{
+  "name": "Calendario Inteligente",
+  "short_name": "Calendario",
+  "description": "Calendario simple para organizar eventos y detectar fechas libres.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8fb",
+  "theme_color": "#f6f8fb",
+  "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "shortcuts": [
+    {
+      "name": "Cargar evento",
+      "short_name": "Nuevo",
+      "url": "/?action=new",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
